@@ -1,0 +1,12 @@
+{
+  "id": "plugin.aimassist",
+  "displayName": "Aim Assist",
+  "entryType": "Dota2Vision.Plugin.AimAssist.AimAssistVisual",
+  "assembly": "Dota2Vision.Plugin.AimAssist.dll",
+  "version": "0.3.1",
+  "enabled": true,
+  "options": {
+    "fov": "180",
+    "smoothing": "6.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "gameVersion": "7.38c",
+  "build": 20260214,
+  "signatures": {
+    "localPlayer": "48 8B 0D ? ? ? ? 48 85 C9 74 0F",
+    "entityList": "48 8B 05 ? ? ? ? 48 8B 88 ? ? ? ?",
+    "viewMatrix": "48 8D 15 ? ? ? ? 48 89 05"
+  },
+  "entityStride": 240,
+  "heroTeamOffset": 0x1A8,
+  "heroHealthOffset": 0x1B4,
+  "heroPosOffset": 0x3C0
+}

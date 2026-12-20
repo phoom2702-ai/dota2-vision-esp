@@ -1,0 +1,23 @@
+{
+  "esp": {
+    "drawBoxes": true,
+    "drawHealthBars": true,
+    "drawSnaplines": true,
+    "drawDistance": false,
+    "fov": 180
+  },
+  "radar": {
+    "enabled": true,
+    "size": 220,
+    "margin": 12
+  },
+  "aimassist": {
+    "enabled": false,
+    "smoothing": 6.0
+  },
+  "hotkeys": {
+    "toggleEsp": "F8",
+    "toggleAimAssist": "F9",
+    "panicExit": "END"
+  }
+}

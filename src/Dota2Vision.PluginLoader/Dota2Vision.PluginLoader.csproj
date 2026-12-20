@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dota2Vision.PluginLoader</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Dota2Vision.Contracts\Dota2Vision.Contracts.csproj" />
+  </ItemGroup>
+</Project>

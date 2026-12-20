@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dota2Vision.Plugin.AimAssist</RootNamespace>
+    <AssemblyName>Dota2Vision.Plugin.AimAssist</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Dota2Vision.Contracts\Dota2Vision.Contracts.csproj" />
+  </ItemGroup>
+</Project>

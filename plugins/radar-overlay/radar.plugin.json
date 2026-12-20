@@ -1,0 +1,12 @@
+{
+  "id": "plugin.radar",
+  "displayName": "Radar Overlay",
+  "entryType": "Dota2Vision.Plugin.RadarOverlay.RadarVisual",
+  "assembly": "Dota2Vision.Plugin.RadarOverlay.dll",
+  "version": "0.2.4",
+  "enabled": true,
+  "options": {
+    "size": "220",
+    "margin": "12"
+  }
+}

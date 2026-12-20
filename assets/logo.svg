@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" fill="#0b0d12"/>
+  <g opacity="0.18" fill="#37e0c8">
+    <rect x="0" y="18" width="256" height="1"/>
+    <rect x="0" y="42" width="256" height="1"/>
+    <rect x="0" y="66" width="256" height="1"/>
+    <rect x="0" y="90" width="256" height="1"/>
+    <rect x="0" y="114" width="256" height="1"/>
+    <rect x="0" y="138" width="256" height="1"/>
+    <rect x="0" y="162" width="256" height="1"/>
+    <rect x="0" y="186" width="256" height="1"/>
+    <rect x="0" y="210" width="256" height="1"/>
+    <rect x="0" y="234" width="256" height="1"/>
+  </g>
+  <!-- angular frame -->
+  <polygon points="20,36 236,20 220,236 36,220" fill="none" stroke="#e8e6df" stroke-width="3"/>
+  <polygon points="20,36 236,20 220,236 36,220" fill="none" stroke="#ff3b2f" stroke-width="1" transform="translate(6,6)"/>
+  <!-- radar reticle rings cropped off-center -->
+  <g transform="translate(118,124) rotate(-14)">
+    <polygon points="-92,0 -60,-48 0,-72 60,-48 92,0 60,48 0,72 -60,48" fill="none" stroke="#37e0c8" stroke-width="2" opacity="0.9"/>
+    <polygon points="-60,0 -38,-30 0,-46 38,-30 60,0 38,30 0,46 -38,30" fill="none" stroke="#e8e6df" stroke-width="1.5" opacity="0.7"/>
+  </g>
+  <!-- vision cone slicing diagonally -->
+  <polygon points="118,124 250,16 250,96" fill="#ff3b2f" opacity="0.28"/>
+  <polygon points="118,124 250,16 250,40" fill="#ff3b2f" opacity="0.55"/>
+  <polyline points="118,124 250,16 250,96" fill="none" stroke="#ff3b2f" stroke-width="2.5"/>
+  <!-- eye shape inside reticle -->
+  <path d="M52 118 Q118 68 184 112 Q118 168 52 118 Z" fill="#0b0d12" stroke="#e8e6df" stroke-width="3"/>
+  <path d="M68 116 Q118 82 168 112 Q118 152 68 116 Z" fill="none" stroke="#37e0c8" stroke-width="2"/>
+  <polygon points="118,92 132,118 118,144 104,118" fill="#37e0c8"/>
+  <polygon points="118,104 124,118 118,132 112,118" fill="#0b0d12"/>
+  <!-- crosshair ticks -->
+  <polyline points="118,80 118,96" stroke="#ff3b2f" stroke-width="3"/>
+  <polyline points="118,140 118,156" stroke="#ff3b2f" stroke-width="3"/>
+  <polyline points="86,118 100,118" stroke="#ff3b2f" stroke-width="3"/>
+  <polyline points="150,118 164,118" stroke="#ff3b2f" stroke-width="3"/>
+  <!-- corner tech accents -->
+  <polyline points="36,60 36,44 52,44" fill="none" stroke="#37e0c8" stroke-width="3"/>
+  <polyline points="204,212 220,212 220,196" fill="none" stroke="#37e0c8" stroke-width="3"/>
+  <polyline points="220,60 220,44 204,44" fill="none" stroke="#ff3b2f" stroke-width="3"/>
+  <polyline points="36,196 36,212 52,212" fill="none" stroke="#ff3b2f" stroke-width="3"/>
+</svg>

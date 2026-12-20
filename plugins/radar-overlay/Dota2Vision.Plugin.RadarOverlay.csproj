@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Dota2Vision.Plugin.RadarOverlay</RootNamespace>
+    <AssemblyName>Dota2Vision.Plugin.RadarOverlay</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Dota2Vision.Contracts\Dota2Vision.Contracts.csproj" />
+  </ItemGroup>
+</Project>

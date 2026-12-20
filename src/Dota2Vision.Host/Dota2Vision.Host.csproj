@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Dota2Vision.Host</RootNamespace>
+    <AssemblyName>dota2-vision-esp</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Dota2Vision.Contracts\Dota2Vision.Contracts.csproj" />
+    <ProjectReference Include="..\Dota2Vision.PluginLoader\Dota2Vision.PluginLoader.csproj" />
+    <ProjectReference Include="..\Dota2Vision.Render\Dota2Vision.Render.csproj" />
+    <ProjectReference Include="..\Dota2Vision.Infrastructure\Dota2Vision.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

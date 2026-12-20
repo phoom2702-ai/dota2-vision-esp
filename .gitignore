@@ -1,0 +1,17 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.log
+*.pdb
+*.dll
+*.exe
+artifacts/
+dist/
+installer/out/
+scripts/out/
+.env
+*.cache
+offsets.local.json
